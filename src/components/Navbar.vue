@@ -22,6 +22,7 @@ const isMenuOpen = ref(false)
       <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-600 dark:text-zinc-300">
         <li><a href="#projects" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Сайты</a></li>
         <li><a href="#videos" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Видеомонтаж</a></li>
+        <li><a href="#pricing" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Цены</a></li>
         <li><a href="#faq" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Вопросы</a></li>
         <li><a href="#contacts" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Контакты</a></li>
       </ul>
@@ -50,6 +51,7 @@ const isMenuOpen = ref(false)
     <div v-if="isMenuOpen" class="md:hidden border-b border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 px-5 py-4 space-y-3">
       <a @click="isMenuOpen = false" href="#projects" class="block text-base font-medium py-1">Сайты</a>
       <a @click="isMenuOpen = false" href="#videos" class="block text-base font-medium py-1">Видеомонтаж</a>
+      <a @click="isMenuOpen = false" href="#pricing" class="block text-base font-medium py-1">Цены</a>
       <a @click="isMenuOpen = false" href="#faq" class="block text-base font-medium py-1">Вопросы</a>
       <a @click="isMenuOpen = false" href="#contacts" class="block text-base font-medium py-1">Контакты</a>
     </div>

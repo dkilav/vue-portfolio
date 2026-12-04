@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar.vue";
 import HeroSection from "./components/HeroSection.vue";
 import WebProjects from "./components/WebProjects.vue";
 import VideoGallery from "./components/VideoGallery.vue";
+import PricingSection from "./components/PricingSection.vue";
 import FaqSection from './components/FaqSection.vue'
 import ContactsFooter from './components/ContactsFooter.vue'
 </script>
@@ -14,6 +15,7 @@ import ContactsFooter from './components/ContactsFooter.vue'
       <HeroSection />
       <WebProjects />
       <VideoGallery />
+      <PricingSection />
       <FaqSection />
     </main>
     <ContactsFooter />
